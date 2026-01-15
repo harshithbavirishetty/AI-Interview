@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-gradient: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  --primary-color: #0f3460;
+  --accent-color: #e94560;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --text-white: #ffffff;
+  --text-dim: #a0a0a0;
+  --success-color: #4cc9f0;
+  --card-radius: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-white);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#root {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.5px;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--card-radius);
+  padding: 2rem;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.btn-primary {
+  background: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(233, 69, 96, 0.6);
+}
+
+.input-zone {
+  border: 2px dashed var(--glass-border);
+  border-radius: var(--card-radius);
+  padding: 3rem;
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.02);
+}
+
+.input-zone:hover {
+  border-color: var(--accent-color);
+  background: rgba(233, 69, 96, 0.05);
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  text-align: left;
+  color: var(--text-white);
+  transition: all 0.2s;
+}
+
+.option-btn:hover, .option-btn.selected {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: var(--success-color);
+}
+
+.result-score {
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--success-color);
+  text-shadow: 0 0 20px rgba(76, 201, 240, 0.5);
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.8rem;
+  margin: 5px;
+}
